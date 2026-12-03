@@ -1,5 +1,13 @@
 # Assignment 10: три врага
 
+## Student verification — confirmation recorded 2026-12-03
+
+> I personally tested the game for Assignment 10. Everything works.
+
+«Я лично проверил игру по заданию 10. Всё работает».
+
+The project author confirmed this personal playtest. This current confirmation supersedes earlier preparation notes that gameplay testing was pending.
+
 ## Запуск
 
 1. Открой эту версию проекта через Unity 6000.6.2f1. Дождись компиляции.

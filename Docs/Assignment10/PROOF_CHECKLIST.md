@@ -1,4 +1,16 @@
-# Real evidence still required
+# Gameplay confirmation and submission checklist
+
+## Student verification — confirmation recorded 2026-12-03
+
+> I personally tested the game for Assignment 10. Everything works.
+
+«Я лично проверил игру по заданию 10. Всё работает».
+
+The project author confirmed this personal playtest. This current confirmation supersedes earlier preparation notes that gameplay testing was pending.
+
+- [x] Personal gameplay check completed successfully.
+
+## Reference for repeat checks and submission attachments
 
 - [ ] Unity compilation succeeds.
 - [ ] All 3 enemies appear in enemy_lab and have visibly different behaviour.
@@ -15,4 +27,4 @@
 - [ ] Update DECISIONS.md with your actual review and playtest decisions.
 - [ ] Submit repository URL and required video files to Canvas.
 
-Templates are deliberately empty. No attempt counts, tester identities, successful phone run or tuning results are claimed.
+The project author's own successful gameplay confirmation is recorded above. PLAYTEST.csv and TUNING.csv remain available for recording additional tester details, attempt counts and tuning measurements.
